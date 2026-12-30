@@ -94,6 +94,10 @@ This Excel project explores sales transactions through formulas, summary tables,
 - Add a refreshable data import process.
 - Include additional periods for trend comparisons.
 
+## Explanation video :
+
+https://drive.google.com/file/d/1v4Yck5UUaNdT9B5S7YPlvEiChheBZbIi/view?usp=sharing
+
 ## Connect with me :
 
 Linkedin ID : www.linkedin.com/in/sneha-polekar-1a8022415
